@@ -1,0 +1,19 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Editor / IDE directories
+.vscode/
+.idea/
+.zed/
+
+# Local secrets / environment files
+.env
+.env.*
