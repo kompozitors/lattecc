@@ -1,0 +1,53 @@
+name: Баг-репорт
+description: Сообщить об ошибке в работе скрипта или лоадера
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: game
+    attributes:
+      label: Игра / компонент
+      options:
+        - loader.lua (общий лоадер)
+        - Granny Shooter
+        - Murder Mystery 2 — AntiStealer
+        - Другое
+    validations:
+      required: true
+
+  - type: input
+    id: executor
+    attributes:
+      label: Экзекьютор
+      description: Название и версия экзекьютора
+      placeholder: Например, Potassium / Wave / Delta / Synapse Z
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Платформа
+      options:
+        - ПК (Windows)
+        - Телефон (Android / iOS)
+        - macOS
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание проблемы
+      description: Что именно не работает и как воспроизвести ошибку?
+    validations:
+      required: true
+
+  - type: textarea
+    id: console
+    attributes:
+      label: Лог консоли (F9)
+      description: Вставьте текст ошибки из консоли Roblox / экзекьютора (если есть)
+      render: text
+    validations:
+      required: false
