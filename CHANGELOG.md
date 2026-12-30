@@ -2,6 +2,13 @@
 
 Все заметные изменения в репозитории **latte.cc** фиксируются в этом файле.
 
+## 2026-12-30
+
+- Релиз **Word Game (Игра в Слова)** (`Games/WordGame/WordGame.lua`, `PlaceId: 71106427459865`) — 100% Mobile Friendly, автофарм с 0ms задержкой, словарь на 19 409 слов, HUD-статусы, конфиги и Server Tools.
+- Релиз **Zombie House** (`Games/ZombieHouse/ZombieHouse.lua`) — 100% Mobile Friendly, полёт с тач-панелью, стрейфы, визуалы, конфиги и Server Tools.
+- Добавлена общая библиотека интерфейса **LatteUI v3.4.0** (`UI/LatteUI.lua`) с поддержкой RU / UA / EN, мобильной кнопкой, подсказками и кэшированием.
+- Обновлён универсальный `loader.lua` (добавлен Word Game и мобильный фолбэк `request` / `http_request`).
+
 ## 2026-12-12
 
 - Добавлен файл лицензии MIT для завендоренной UI-библиотеки (`Obsidian/LICENSE`).
